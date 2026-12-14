@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/unplugged-banner.svg" alt="João Pedro do Carmo — Unplugged in Code" width="100%" />
+  <img src="./assets/unplugged-banner-live.svg" alt="João Pedro do Carmo — Unplugged in Code" width="100%" />
   <br>
   <a href="https://www.linkedin.com/in/docarmojoao/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn — /in/docarmojoao" width="32.5%" /></a>
   <a href="mailto:docarmojoao4@gmail.com"><img src="./assets/btn-email.svg" alt="Email — docarmojoao4@gmail.com" width="32.5%" /></a>
@@ -31,5 +31,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/unplugged-footer.svg" alt="Come as you are — Thanks for stopping by the session" width="100%" />
+  <img src="./assets/unplugged-footer-live.svg" alt="Come as you are — Thanks for stopping by the session" width="100%" />
 </p>
