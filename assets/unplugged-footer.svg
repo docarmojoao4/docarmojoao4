@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 94" width="900" height="94" role="img" aria-label="Unplugged in Code — Stage Footer">
+  <defs>
+    <radialGradient id="footBg" cx="50%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#2a1938"/>
+      <stop offset="52%" stop-color="#131730"/>
+      <stop offset="100%" stop-color="#090b14"/>
+    </radialGradient>
+    <linearGradient id="roseEdgeL" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e33d68" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e33d68" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="roseEdgeR" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#e33d68" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e33d68" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6cc" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#f7b24a" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#e06b38" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="6" width="892" height="82" rx="7" fill="url(#footBg)"/>
+  <polygon points="4,88 180,88 110,6 4,6" fill="url(#roseEdgeL)"/>
+  <polygon points="896,88 720,88 790,6 896,6" fill="url(#roseEdgeR)"/>
+
+  <!-- Moldura rabiscada -->
+  <path d="M 6 9 Q 450 4 894 9" fill="none" stroke="#ece8e1" stroke-width="1.1" opacity="0.45"/>
+  <path d="M 10 12 Q 450 8 890 13" fill="none" stroke="#e33d68" stroke-width="1" opacity="0.55"/>
+  <path d="M 6 86 Q 450 90 894 86" fill="none" stroke="#ece8e1" stroke-width="1" opacity="0.35"/>
+
+  <!-- Lírio + velas esquerda -->
+  <g transform="translate(52, 56) scale(0.75)">
+    <ellipse cx="0" cy="-9" rx="3.2" ry="8.5" fill="#f7f5f0" transform="rotate(-12)"/>
+    <ellipse cx="7" cy="-2" rx="3" ry="8" fill="#e6e4e0" transform="rotate(48)"/>
+    <ellipse cx="-7" cy="-2" rx="3" ry="8" fill="#e6e4e0" transform="rotate(-52)"/>
+    <circle cx="0" cy="0" r="2" fill="#9c2944"/>
+  </g>
+  <rect x="86" y="54" width="5" height="32" fill="#07070f"/>
+  <rect x="98" y="62" width="5" height="24" fill="#07070f"/>
+  <circle cx="88.5" cy="50" r="10" fill="url(#cg)"/>
+  <circle cx="100.5" cy="58" r="8.5" fill="url(#cg)"/>
+  <circle cx="88.5" cy="50" r="2" fill="#fffbe0"/>
+  <circle cx="100.5" cy="58" r="1.8" fill="#fffbe0"/>
+
+  <!-- Lírio + velas direita -->
+  <g transform="translate(848, 56) scale(0.75)">
+    <ellipse cx="0" cy="-9" rx="3.2" ry="8.5" fill="#f7f5f0" transform="rotate(12)"/>
+    <ellipse cx="-7" cy="-2" rx="3" ry="8" fill="#e6e4e0" transform="rotate(-48)"/>
+    <ellipse cx="7" cy="-2" rx="3" ry="8" fill="#e6e4e0" transform="rotate(52)"/>
+    <circle cx="0" cy="0" r="2" fill="#9c2944"/>
+  </g>
+  <rect x="809" y="54" width="5" height="32" fill="#07070f"/>
+  <rect x="797" y="62" width="5" height="24" fill="#07070f"/>
+  <circle cx="811.5" cy="50" r="10" fill="url(#cg)"/>
+  <circle cx="799.5" cy="58" r="8.5" fill="url(#cg)"/>
+  <circle cx="811.5" cy="50" r="2" fill="#fffbe0"/>
+  <circle cx="799.5" cy="58" r="1.8" fill="#fffbe0"/>
+
+  <!-- Créditos finais estilo contracapa do álbum -->
+  <text x="450" y="42" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="14.5" fill="#f2efe9" letter-spacing="0.6">
+    “Come as you are.” — Thanks for stopping by the session.
+  </text>
+  <text x="450" y="66" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="10" letter-spacing="2.6" fill="#e86f8c">
+    JOÃO PEDRO DO CARMO  ·  FATEC MOGI DAS CRUZES  ·  UNPLUGGED IN CODE
+  </text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 166" width="900" height="166" role="img" aria-label="About Me — João Pedro do Carmo, Systems Analysis and Development student at Fatec Mogi das Cruzes">
+  <defs>
+    <linearGradient id="abg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131834"/>
+      <stop offset="62%" stop-color="#0c0f20"/>
+      <stop offset="100%" stop-color="#271329"/>
+    </linearGradient>
+    <linearGradient id="abeam" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e33d68" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#e33d68" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#ff8aa6" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="158" rx="6" fill="url(#abg)"/>
+  <polygon points="750,4 860,4 790,162 680,162" fill="url(#abeam)"/>
+
+  <!-- Moldura rabiscada -->
+  <rect x="4" y="4" width="892" height="158" rx="6" fill="none" stroke="#040509" stroke-width="2.5"/>
+  <path d="M 8 6 Q 450 2 892 7" fill="none" stroke="#ece8e1" stroke-width="1" opacity="0.4"/>
+  <path d="M 8 160 Q 450 164 892 159" fill="none" stroke="#e33d68" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 6 10 Q 3 83 7 156" fill="none" stroke="#ece8e1" stroke-width="0.9" opacity="0.3"/>
+  <path d="M 894 10 Q 897 83 893 156" fill="none" stroke="#e33d68" stroke-width="0.9" opacity="0.4"/>
+
+  <!-- Barra lateral carmim estilo citação de encarte -->
+  <rect x="24" y="22" width="3.5" height="122" rx="1.5" fill="#e33d68"/>
+
+  <!-- Bio -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#e6e2da">
+    <text x="44" y="42">
+      I'm <tspan font-weight="700" fill="#f5ce3e">João Pedro do Carmo</tspan>, a <tspan font-weight="700" fill="#f7f5f0">Systems Analysis and Development</tspan> student at <tspan font-weight="700" fill="#ff7c9d">Fatec Mogi das Cruzes</tspan>,
+    </text>
+    <text x="44" y="65">
+      with a solid foundation in software development, database management, and data analysis,
+    </text>
+    <text x="44" y="88">
+      combined with practical experience in user support and administrative routines.
+    </text>
+
+    <text x="44" y="119">
+      Analytical and organized profile, fast learner, with upper-intermediate English (<tspan font-weight="700" fill="#9aa8e0">B2 / TOEIC</tspan>).
+    </text>
+    <text x="44" y="142">
+      Currently looking for my <tspan font-weight="700" fill="#f5ce3e">first opportunity in IT</tspan> to build real systems and keep growing technically.
+    </text>
+  </g>
+</svg>

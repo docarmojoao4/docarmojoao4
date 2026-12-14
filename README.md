@@ -12,58 +12,46 @@
   <a href="https://github.com/docarmojoao4">
     <img src="https://img.shields.io/badge/GITHUB-111428?style=flat-square&logo=github&logoColor=F2EFE9" alt="GitHub" />
   </a>
-</div>
 
-<br>
+  <br><br>
 
-### `SIDE A` · ABOUT ME
+  <!-- SIDE A: ABOUT ME -->
+  <img src="./assets/sec-about.svg" alt="Side A — About Me" width="100%" />
+  <img src="./assets/unplugged-about.svg" alt="João Pedro do Carmo — Systems Analysis and Development student at Fatec Mogi das Cruzes, B2 English, looking for first opportunity in IT" width="100%" />
 
-I'm **João Pedro do Carmo**, a **Systems Analysis and Development** student at **Fatec Mogi das Cruzes**, with a solid foundation in software development, database management, and data analysis, combined with practical experience in user support and administrative routines.
+  <br><br>
 
-I have an analytical and organized profile, learn fast, and communicate in upper-intermediate English (**B2 / TOEIC**). Currently looking for my **first opportunity in IT**, ready to contribute to real-world systems and keep growing technically.
+  <!-- SETLIST: FEATURED PROJECTS -->
+  <img src="./assets/sec-setlist.svg" alt="Setlist — Featured Projects" width="100%" />
+  <a href="https://github.com/docarmojoao4/cadastro-fornecedores">
+    <img src="./assets/track-01-fornecedores.svg" alt="Track 01 — Cadastro de Fornecedores" width="100%" />
+  </a>
+  <a href="https://github.com/docarmojoao4/crud-estudantes-login">
+    <img src="./assets/track-02-estudantes.svg" alt="Track 02 — CRUD de Estudantes e Login" width="100%" />
+  </a>
+  <a href="https://registro-de-ocorrencias.vercel.app">
+    <img src="./assets/track-03-ocorrencias.svg" alt="Track 03 — Registro de Ocorrências (Live App)" width="100%" />
+  </a>
+  <sub><a href="https://github.com/docarmojoao4/registro-ocorrencias">Source code — registro-ocorrencias ↗</a></sub>
 
----
+  <br><br>
 
-### `SETLIST` · FEATURED PROJECTS
+  <!-- BACKLINE: TECH STACK & DATA -->
+  <img src="./assets/sec-backline.svg" alt="Backline — Tech Stack & Data" width="100%" />
+  <img src="./assets/unplugged-backline.svg" alt="Tech Stack: Java, Spring Boot, Python, HTML5, CSS3, JavaScript, TypeScript, MySQL, PostgreSQL, Power BI, Microsoft Excel, Google Sheets" width="100%" />
 
-> **01. [Cadastro de Fornecedores](https://github.com/docarmojoao4/cadastro-fornecedores)** — *Supplier Registration*<br>
-> Full-stack supplier CRUD application built for Software Engineering III at Fatec Mogi das Cruzes, focused on data validation and organized record management.<br>
-> `Java` · `Full-Stack` · `CRUD`
+  <br><br>
 
-> **02. [CRUD de Estudantes & Login](https://github.com/docarmojoao4/crud-estudantes-login)** — *Student Management & Auth*<br>
-> Full-stack student management CRUD integrated with a dedicated login and authentication flow.<br>
-> `Java` · `Full-Stack` · `Authentication`
+  <!-- SIDE B: LIVE SESSION METRICS -->
+  <img src="./assets/sec-metrics.svg" alt="Side B — Live Session Metrics" width="100%" />
 
-> **03. [Registro de Ocorrências](https://github.com/docarmojoao4/registro-ocorrencias)** — *Incident Reporting* · [**Live Demo ↗**](https://registro-ocorrencias-wheat.vercel.app)<br>
-> Web application for logging, categorizing, and tracking employee incidents, deployed live on Vercel.<br>
-> `TypeScript` · `Web App` · `Vercel`
+  <br>
 
-> **04. [Microsserviço Java](https://github.com/docarmojoao4/micro-servico-java)** — *REST Microservice*<br>
-> Java microservice exposing endpoints for average calculation and date, time, and location queries.<br>
-> `Java` · `REST API` · `Microservice`
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=docarmojoao4&show_icons=true&bg_color=0e1122&title_color=f5ce3e&text_color=f0ede6&icon_color=e84c6f&border_color=4d2440&include_all_commits=false&count_private=false" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=docarmojoao4&bg_color=0e1122&title_color=f5ce3e&text_color=f0ede6&border_color=4d2440&include_all_commits=false&count_private=false&layout=compact" />
 
----
+  <br><br>
 
-### `BACKLINE` · TECH STACK & DATA
-
-| Section | Instruments |
-| :--- | :--- |
-| **Backend & Core** | ![Java](https://img.shields.io/badge/Java-111428?style=flat-square&logo=openjdk&logoColor=F5CE3E) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-111428?style=flat-square&logo=springboot&logoColor=E84C6F) ![Python](https://img.shields.io/badge/Python-111428?style=flat-square&logo=python&logoColor=F5CE3E) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-111428?style=flat-square&logo=html5&logoColor=E84C6F) ![CSS3](https://img.shields.io/badge/CSS3-111428?style=flat-square&logo=css3&logoColor=8E9CD9) ![JavaScript](https://img.shields.io/badge/JavaScript-111428?style=flat-square&logo=javascript&logoColor=F5CE3E) ![TypeScript](https://img.shields.io/badge/TypeScript-111428?style=flat-square&logo=typescript&logoColor=8E9CD9) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-111428?style=flat-square&logo=mysql&logoColor=8E9CD9) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111428?style=flat-square&logo=postgresql&logoColor=8E9CD9) |
-| **Data & BI** | ![Power BI](https://img.shields.io/badge/Power_BI-111428?style=flat-square&logo=powerbi&logoColor=F5CE3E) ![Excel](https://img.shields.io/badge/Excel-111428?style=flat-square&logo=microsoft-excel&logoColor=F2EFE9) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-111428?style=flat-square&logo=google-sheets&logoColor=F2EFE9) |
-
----
-
-### `SIDE B` · LIVE SESSION METRICS
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=docarmojoao4&show_icons=true&bg_color=0e1122&title_color=f5ce3e&text_color=f0ede6&icon_color=e84c6f&border_color=4d2440&include_all_commits=false&count_private=false" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=docarmojoao4&bg_color=0e1122&title_color=f5ce3e&text_color=f0ede6&border_color=4d2440&include_all_commits=false&count_private=false&layout=compact" />
-</div>
-
-<br>
-
-<div align="center">
-  <sub><code>RECORDED IN MOGI DAS CRUZES • INSPIRED BY NIRVANA UNPLUGGED (1993)</code></sub>
+  <!-- STAGE FOOTER -->
+  <img src="./assets/unplugged-footer.svg" alt="Come as you are — Thanks for stopping by the session" width="100%" />
 </div>

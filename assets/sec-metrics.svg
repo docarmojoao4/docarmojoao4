@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Side B — Live Session Metrics">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#131730"/>
+      <stop offset="68%" stop-color="#0d1022"/>
+      <stop offset="100%" stop-color="#2a1428"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e33d68" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e33d68" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ff8aa6" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="goldTitle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8322e"/>
+      <stop offset="52%" stop-color="#f28121"/>
+      <stop offset="100%" stop-color="#fae243"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="892" height="46" rx="5" fill="url(#bg)"/>
+  <polygon points="735,4 820,4 785,50 700,50" fill="url(#beam)"/>
+  <path d="M 5 7 Q 450 2 895 6" fill="none" stroke="#ece8e1" stroke-width="1" opacity="0.45"/>
+  <path d="M 5 48 Q 450 52 895 47" fill="none" stroke="#e33d68" stroke-width="1.2" opacity="0.65"/>
+  <path d="M 10 49 Q 450 46 890 50" fill="none" stroke="#ece8e1" stroke-width="0.9" opacity="0.35"/>
+  <rect x="20" y="14" width="76" height="24" rx="2" fill="#1d0d17" stroke="#dc2f46" stroke-width="1.2"/>
+  <text x="58" y="30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="11.5" font-weight="700" letter-spacing="2" fill="#ff546c">SIDE B</text>
+  <text x="114" y="34" font-family="Georgia, Times New Roman, serif" font-size="21" font-weight="700" letter-spacing="3" fill="url(#goldTitle)">LIVE SESSION METRICS</text>
+  <text x="454" y="32" font-family="Courier New, Courier, monospace" font-size="10.5" letter-spacing="2" fill="#9ba6d6" opacity="0.85">·  GITHUB TAPE LOG</text>
+  <g transform="translate(848, 12)">
+    <rect x="4" y="14" width="4" height="16" fill="#07070e"/>
+    <rect x="13" y="18" width="4" height="12" fill="#07070e"/>
+    <circle cx="6" cy="11" r="6" fill="#f7b24a" opacity="0.28"/>
+    <circle cx="15" cy="15" r="5" fill="#f7b24a" opacity="0.28"/>
+    <circle cx="6" cy="11" r="1.9" fill="#fffbe0"/>
+    <circle cx="15" cy="15" r="1.7" fill="#fffbe0"/>
+  </g>
+</svg>
