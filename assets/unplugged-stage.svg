@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="João Pedro do Carmo — Unplugged in Code">
+  <defs>
+    <!-- Luz quente de palco -->
+    <radialGradient id="stageGlow" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#4a2b14" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#21130d" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#0b0807" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Feixe do lustre -->
+    <linearGradient id="chandelierBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7c873" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#d49142" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0b0807" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Cortinas de veludo vinho/escuro -->
+    <linearGradient id="curtainL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a0a0c"/>
+      <stop offset="35%" stop-color="#2c1114"/>
+      <stop offset="65%" stop-color="#17090b"/>
+      <stop offset="100%" stop-color="#0b0807" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="curtainR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1a0a0c"/>
+      <stop offset="35%" stop-color="#2c1114"/>
+      <stop offset="65%" stop-color="#17090b"/>
+      <stop offset="100%" stop-color="#0b0807" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Chão de madeira escura -->
+    <linearGradient id="stageFloor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#241710"/>
+      <stop offset="30%" stop-color="#150e0a"/>
+      <stop offset="100%" stop-color="#090605"/>
+    </linearGradient>
+
+    <!-- Halo das velas -->
+    <radialGradient id="candleHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffcb6b" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#d97b24" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#d97b24" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Corpo das velas pretas -->
+    <linearGradient id="blackWax" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d0a09"/>
+      <stop offset="70%" stop-color="#1c1512"/>
+      <stop offset="100%" stop-color="#38281e"/>
+    </linearGradient>
+    <linearGradient id="blackWaxR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0d0a09"/>
+      <stop offset="70%" stop-color="#1c1512"/>
+      <stop offset="100%" stop-color="#38281e"/>
+    </linearGradient>
+
+    <style>
+      .flicker-a { animation: flickerA 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+      .flicker-b { animation: flickerB 2.7s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+      .flicker-c { animation: flickerC 4.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+      .halo-pulse { animation: haloPulse 3.6s ease-in-out infinite; }
+
+      @keyframes flickerA {
+        0%, 100% { transform: scaleY(1) skewX(0deg); opacity: 0.95; }
+        30% { transform: scaleY(1.08) skewX(-2deg); opacity: 1; }
+        60% { transform: scaleY(0.92) skewX(2deg); opacity: 0.85; }
+      }
+      @keyframes flickerB {
+        0%, 100% { transform: scaleY(1) skewX(1deg); opacity: 0.9; }
+        45% { transform: scaleY(0.9) skewX(-2deg); opacity: 0.8; }
+        75% { transform: scaleY(1.1) skewX(1deg); opacity: 1; }
+      }
+      @keyframes flickerC {
+        0%, 100% { transform: scaleY(1); opacity: 0.92; }
+        50% { transform: scaleY(1.07) skewX(1.5deg); opacity: 1; }
+      }
+      @keyframes haloPulse {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Fundo do palco -->
+  <rect width="900" height="320" fill="url(#stageGlow)" rx="8"/>
+
+  <!-- Cortinas laterais -->
+  <rect x="0" y="0" width="190" height="290" fill="url(#curtainL)"/>
+  <rect x="710" y="0" width="190" height="290" fill="url(#curtainR)"/>
+  <g stroke="#090405" stroke-width="2" opacity="0.55">
+    <path d="M 28 0 Q 34 140 24 285"/>
+    <path d="M 62 0 Q 70 140 58 285"/>
+    <path d="M 98 0 Q 104 140 94 285"/>
+    <path d="M 872 0 Q 866 140 876 285"/>
+    <path d="M 838 0 Q 830 140 842 285"/>
+    <path d="M 802 0 Q 796 140 806 285"/>
+  </g>
+
+  <!-- Feixe de luz do lustre -->
+  <polygon points="365,55 535,55 680,285 220,285" fill="url(#chandelierBeam)"/>
+
+  <!-- 6 cordas sutis de violão acústico atravessando o fundo -->
+  <g stroke="#d49a55" opacity="0.13">
+    <line x1="150" y1="146" x2="750" y2="146" stroke-width="0.6"/>
+    <line x1="150" y1="152" x2="750" y2="152" stroke-width="0.7"/>
+    <line x1="150" y1="158" x2="750" y2="158" stroke-width="0.8"/>
+    <line x1="150" y1="164" x2="750" y2="164" stroke-width="0.9"/>
+    <line x1="150" y1="170" x2="750" y2="170" stroke-width="1.0"/>
+    <line x1="150" y1="176" x2="750" y2="176" stroke-width="1.15"/>
+  </g>
+
+  <!-- Lustre de cristal no topo -->
+  <g id="chandelier">
+    <line x1="450" y1="0" x2="450" y2="68" stroke="#c89a5b" stroke-width="1.4" opacity="0.7"/>
+    <circle cx="450" cy="34" r="4" fill="#d9a864" opacity="0.85"/>
+    <!-- Braços do lustre -->
+    <g fill="none" stroke="#c89a5b" stroke-width="1.2" opacity="0.72">
+      <path d="M 450 42 C 430 62, 405 60, 392 44"/>
+      <path d="M 450 42 C 470 62, 495 60, 508 44"/>
+      <path d="M 450 48 C 435 66, 422 62, 418 50"/>
+      <path d="M 450 48 C 465 66, 478 62, 482 50"/>
+    </g>
+    <!-- Cristais pendentes -->
+    <g fill="#f3dfc1" opacity="0.45">
+      <polygon points="450,68 453,75 450,82 447,75"/>
+      <polygon points="418,62 420,67 418,72 416,67"/>
+      <polygon points="482,62 484,67 482,72 480,67"/>
+      <polygon points="392,58 394,63 392,68 390,63"/>
+      <polygon points="508,58 510,63 508,68 506,63"/>
+    </g>
+    <!-- Velinhas do lustre -->
+    <g class="halo-pulse">
+      <circle cx="392" cy="41" r="11" fill="url(#candleHalo)"/>
+      <circle cx="418" cy="47" r="10" fill="url(#candleHalo)"/>
+      <circle cx="482" cy="47" r="10" fill="url(#candleHalo)"/>
+      <circle cx="508" cy="41" r="11" fill="url(#candleHalo)"/>
+    </g>
+    <g fill="#fff0c2">
+      <circle cx="392" cy="41" r="2.1"/>
+      <circle cx="418" cy="47" r="1.9"/>
+      <circle cx="482" cy="47" r="1.9"/>
+      <circle cx="508" cy="41" r="2.1"/>
+    </g>
+  </g>
+
+  <!-- Tipografia estilo transmissão MTV Unplugged / encarte 1993 -->
+  <text x="450" y="114" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="10.5" letter-spacing="3" fill="#c99555" opacity="0.9">
+    LIVE SESSION  •  UNPLUGGED IN CODE  •  MOGI DAS CRUZES
+  </text>
+
+  <text x="450" y="164" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="36" letter-spacing="4.5" fill="#f5ebdc">
+    JOÃO PEDRO DO CARMO
+  </text>
+
+  <!-- Linha divisória com detalhe central -->
+  <line x1="280" y1="184" x2="435" y2="184" stroke="#c99555" stroke-width="0.8" opacity="0.5"/>
+  <polygon points="450,180 454,184 450,188 446,184" fill="#d9a45b" opacity="0.85"/>
+  <line x1="465" y1="184" x2="620" y2="184" stroke="#c99555" stroke-width="0.8" opacity="0.5"/>
+
+  <text x="450" y="211" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="15.5" letter-spacing="0.6" fill="#dfb06a">
+    Full-Stack Development &amp; Data Analysis — Come As You Are
+  </text>
+
+  <text x="450" y="242" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="10" letter-spacing="2.2" fill="#a89886">
+    SYSTEMS ANALYSIS @ FATEC   |   ENGLISH B2   |   STEREO SESSION
+  </text>
+
+  <!-- Chão do palco -->
+  <rect x="0" y="282" width="900" height="38" fill="url(#stageFloor)"/>
+  <line x1="0" y1="282" x2="900" y2="282" stroke="#523622" stroke-width="1" opacity="0.6"/>
+
+  <!-- Arranjo de Lírios Brancos + Folhagem Verde-Oliva (Esquerda) -->
+  <g id="lilies-left" opacity="0.82">
+    <path d="M 188 286 Q 198 262 212 252" fill="none" stroke="#5c6648" stroke-width="1.8"/>
+    <path d="M 192 286 Q 178 268 172 258" fill="none" stroke="#5c6648" stroke-width="1.5"/>
+    <path d="M 195 275 Q 208 272 215 278 Q 205 282 195 275 Z" fill="#4f593e"/>
+    <!-- Flor do lírio -->
+    <g transform="translate(212, 250)">
+      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#ede2d0" transform="rotate(-15)"/>
+      <ellipse cx="6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(42)"/>
+      <ellipse cx="-6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(-58)"/>
+      <ellipse cx="4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(115)"/>
+      <ellipse cx="-4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(-115)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#7a2c24"/>
+    </g>
+    <!-- Segundo botão menor -->
+    <g transform="translate(172, 257) scale(0.72)">
+      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#e6d9c5" transform="rotate(-25)"/>
+      <ellipse cx="6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(35)"/>
+      <ellipse cx="-6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(-65)"/>
+      <circle cx="0" cy="0" r="2" fill="#7a2c24"/>
+    </g>
+  </g>
+
+  <!-- Arranjo de Lírios Brancos + Folhagem Verde-Oliva (Direita) -->
+  <g id="lilies-right" opacity="0.82">
+    <path d="M 712 286 Q 702 262 688 252" fill="none" stroke="#5c6648" stroke-width="1.8"/>
+    <path d="M 708 286 Q 722 268 728 258" fill="none" stroke="#5c6648" stroke-width="1.5"/>
+    <path d="M 705 275 Q 692 272 685 278 Q 695 282 705 275 Z" fill="#4f593e"/>
+    <g transform="translate(688, 250)">
+      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#ede2d0" transform="rotate(15)"/>
+      <ellipse cx="-6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(-42)"/>
+      <ellipse cx="6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(58)"/>
+      <ellipse cx="-4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(-115)"/>
+      <ellipse cx="4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(115)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#7a2c24"/>
+    </g>
+    <g transform="translate(728, 257) scale(0.72)">
+      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#e6d9c5" transform="rotate(25)"/>
+      <ellipse cx="-6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(-35)"/>
+      <ellipse cx="6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(65)"/>
+      <circle cx="0" cy="0" r="2" fill="#7a2c24"/>
+    </g>
+  </g>
+
+  <!-- Velas Pretas (Esquerda) -->
+  <g id="candles-left">
+    <!-- Halos -->
+    <circle cx="88" cy="216" r="26" fill="url(#candleHalo)" class="halo-pulse"/>
+    <circle cx="118" cy="238" r="22" fill="url(#candleHalo)" class="halo-pulse"/>
+    <circle cx="144" cy="252" r="20" fill="url(#candleHalo)" class="halo-pulse"/>
+    <!-- Corpos -->
+    <rect x="80" y="226" width="16" height="66" rx="2" fill="url(#blackWax)"/>
+    <rect x="111" y="248" width="14" height="46" rx="2" fill="url(#blackWax)"/>
+    <rect x="138" y="261" width="12" height="33" rx="2" fill="url(#blackWax)"/>
+    <!-- Chamas -->
+    <path d="M 88 206 C 92 213, 92 221, 88 224 C 84 221, 84 213, 88 206 Z" fill="#f09432" class="flicker-a"/>
+    <path d="M 88 213 C 90 217, 90 221, 88 223 C 86 221, 86 217, 88 213 Z" fill="#fff4cc" class="flicker-a"/>
+
+    <path d="M 118 230 C 121.5 236, 121.5 243, 118 246 C 114.5 243, 114.5 236, 118 230 Z" fill="#f09432" class="flicker-b"/>
+    <path d="M 118 236 C 119.8 239.5, 119.8 243, 118 245 C 116.2 243, 116.2 239.5, 118 236 Z" fill="#fff4cc" class="flicker-b"/>
+
+    <path d="M 144 245 C 147 250, 147 256, 144 259 C 141 256, 141 250, 144 245 Z" fill="#f09432" class="flicker-c"/>
+    <path d="M 144 250 C 145.5 253, 145.5 256, 144 258 C 142.5 256, 142.5 253, 144 250 Z" fill="#fff4cc" class="flicker-c"/>
+  </g>
+
+  <!-- Velas Pretas (Direita) -->
+  <g id="candles-right">
+    <circle cx="812" cy="216" r="26" fill="url(#candleHalo)" class="halo-pulse"/>
+    <circle cx="782" cy="238" r="22" fill="url(#candleHalo)" class="halo-pulse"/>
+    <circle cx="756" cy="252" r="20" fill="url(#candleHalo)" class="halo-pulse"/>
+    <!-- Corpos -->
+    <rect x="804" y="226" width="16" height="66" rx="2" fill="url(#blackWaxR)"/>
+    <rect x="775" y="248" width="14" height="46" rx="2" fill="url(#blackWaxR)"/>
+    <rect x="750" y="261" width="12" height="33" rx="2" fill="url(#blackWaxR)"/>
+    <!-- Chamas -->
+    <path d="M 812 206 C 816 213, 816 221, 812 224 C 808 221, 808 213, 812 206 Z" fill="#f09432" class="flicker-b"/>
+    <path d="M 812 213 C 814 217, 814 221, 812 223 C 810 221, 810 217, 812 213 Z" fill="#fff4cc" class="flicker-b"/>
+
+    <path d="M 782 230 C 785.5 236, 785.5 243, 782 246 C 778.5 243, 778.5 236, 782 230 Z" fill="#f09432" class="flicker-c"/>
+    <path d="M 782 236 C 783.8 239.5, 783.8 243, 782 245 C 780.2 243, 780.2 239.5, 782 236 Z" fill="#fff4cc" class="flicker-c"/>
+
+    <path d="M 756 245 C 759 250, 759 256, 756 259 C 753 256, 753 250, 756 245 Z" fill="#f09432" class="flicker-a"/>
+    <path d="M 756 250 C 757.5 253, 757.5 256, 756 258 C 754.5 256, 754.5 253, 756 250 Z" fill="#fff4cc" class="flicker-a"/>
+  </g>
+
+  <!-- Moldura fina vintage -->
+  <rect x="14" y="14" width="872" height="292" rx="4" fill="none" stroke="#d49a55" stroke-width="0.9" opacity="0.22"/>
+</svg>
