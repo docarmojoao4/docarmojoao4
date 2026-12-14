@@ -1,259 +1,282 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="João Pedro do Carmo — Unplugged in Code">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" aria-label="João Pedro do Carmo — Unplugged in Code">
   <defs>
-    <!-- Luz quente de palco -->
-    <radialGradient id="stageGlow" cx="50%" cy="44%" r="58%">
-      <stop offset="0%" stop-color="#4a2b14" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#21130d" stop-opacity="0.98"/>
-      <stop offset="100%" stop-color="#0b0807" stop-opacity="1"/>
+    <!-- Recorte orgânico estilo capa MTV Unplugged -->
+    <clipPath id="stageClip">
+      <path d="M 36 28 Q 450 18 864 27 Q 872 148 863 268 Q 450 278 35 267 Q 26 148 36 28 Z"/>
+    </clipPath>
+
+    <!-- Fundo índigo noturno do palco (Fotos 1 e 3) -->
+    <radialGradient id="indigoStage" cx="50%" cy="55%" r="65%">
+      <stop offset="0%" stop-color="#28234a"/>
+      <stop offset="48%" stop-color="#171b38"/>
+      <stop offset="100%" stop-color="#090b18"/>
     </radialGradient>
 
-    <!-- Feixe do lustre -->
-    <linearGradient id="chandelierBeam" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#f7c873" stop-opacity="0.18"/>
-      <stop offset="65%" stop-color="#d49142" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0b0807" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Cortinas de veludo vinho/escuro -->
-    <linearGradient id="curtainL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1a0a0c"/>
-      <stop offset="35%" stop-color="#2c1114"/>
-      <stop offset="65%" stop-color="#17090b"/>
-      <stop offset="100%" stop-color="#0b0807" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="curtainR" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#1a0a0c"/>
-      <stop offset="35%" stop-color="#2c1114"/>
-      <stop offset="65%" stop-color="#17090b"/>
-      <stop offset="100%" stop-color="#0b0807" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Chão de madeira escura -->
-    <linearGradient id="stageFloor" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#241710"/>
-      <stop offset="30%" stop-color="#150e0a"/>
-      <stop offset="100%" stop-color="#090605"/>
-    </linearGradient>
-
-    <!-- Halo das velas -->
-    <radialGradient id="candleHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffcb6b" stop-opacity="0.55"/>
-      <stop offset="45%" stop-color="#d97b24" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#d97b24" stop-opacity="0"/>
+    <!-- Reflexo azul-violeta do tapete no chão -->
+    <radialGradient id="rugBlue" cx="42%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#4c5ca6" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#2a3166" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0b0d1c" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Corpo das velas pretas -->
-    <linearGradient id="blackWax" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d0a09"/>
-      <stop offset="70%" stop-color="#1c1512"/>
-      <stop offset="100%" stop-color="#38281e"/>
+    <!-- Reflexo rosado no chão -->
+    <radialGradient id="rugRose" cx="62%" cy="86%" r="36%">
+      <stop offset="0%" stop-color="#d64b73" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#7d2244" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0b0d1c" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cortinas translúcidas azul-violeta / púrpura (Foto 3) -->
+    <linearGradient id="drapeBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d6cb8" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#4a3c78" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#12142b" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="blackWaxR" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#0d0a09"/>
-      <stop offset="70%" stop-color="#1c1512"/>
-      <stop offset="100%" stop-color="#38281e"/>
+    <linearGradient id="drapeMagenta" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b83b6b" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#6b2552" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#12142b" stop-opacity="0"/>
     </linearGradient>
+
+    <!-- Feixes diagonais rosa-carmim subindo do chão (Fotos 1 e 2) -->
+    <linearGradient id="pinkBeamUp" x1="50%" y1="100%" x2="35%" y2="0%">
+      <stop offset="0%" stop-color="#ff8aa6" stop-opacity="0.88"/>
+      <stop offset="28%" stop-color="#e33d68" stop-opacity="0.62"/>
+      <stop offset="72%" stop-color="#a8224a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5e1330" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Foco brilhante dos refletores de chão -->
+    <radialGradient id="floorBulb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5f8" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#ff7c9d" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#d92b5a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Halo quente das velas pretas -->
+    <radialGradient id="candleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6cc" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#f7b24a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#e06b38" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Degradê clássico do logo NIRVANA na capa (Vermelho -> Laranja -> Amarelo) -->
+    <linearGradient id="nirvanaTitle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#df2027"/>
+      <stop offset="48%" stop-color="#f07219"/>
+      <stop offset="100%" stop-color="#fae243"/>
+    </linearGradient>
+
+    <!-- Vinheta suave no centro para nitidez máxima do texto -->
+    <radialGradient id="textScrim" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#080a16" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#080a16" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080a16" stop-opacity="0"/>
+    </radialGradient>
 
     <style>
-      .flicker-a { animation: flickerA 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
-      .flicker-b { animation: flickerB 2.7s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
-      .flicker-c { animation: flickerC 4.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
-      .halo-pulse { animation: haloPulse 3.6s ease-in-out infinite; }
-
-      @keyframes flickerA {
-        0%, 100% { transform: scaleY(1) skewX(0deg); opacity: 0.95; }
-        30% { transform: scaleY(1.08) skewX(-2deg); opacity: 1; }
-        60% { transform: scaleY(0.92) skewX(2deg); opacity: 0.85; }
+      .f1 { animation: flk 3.1s ease-in-out infinite; }
+      .f2 { animation: flk 2.5s ease-in-out infinite; }
+      .f3 { animation: flk 3.8s ease-in-out infinite; }
+      .beam { animation: bPulse 5.5s ease-in-out infinite; }
+      @keyframes flk {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
       }
-      @keyframes flickerB {
-        0%, 100% { transform: scaleY(1) skewX(1deg); opacity: 0.9; }
-        45% { transform: scaleY(0.9) skewX(-2deg); opacity: 0.8; }
-        75% { transform: scaleY(1.1) skewX(1deg); opacity: 1; }
-      }
-      @keyframes flickerC {
-        0%, 100% { transform: scaleY(1); opacity: 0.92; }
-        50% { transform: scaleY(1.07) skewX(1.5deg); opacity: 1; }
-      }
-      @keyframes haloPulse {
-        0%, 100% { opacity: 0.78; }
+      @keyframes bPulse {
+        0%, 100% { opacity: 0.86; }
         50% { opacity: 1; }
       }
     </style>
   </defs>
 
-  <!-- Fundo do palco -->
-  <rect width="900" height="320" fill="url(#stageGlow)" rx="8"/>
+  <!-- Base escura geral -->
+  <rect width="900" height="350" rx="10" fill="#090b14"/>
 
-  <!-- Cortinas laterais -->
-  <rect x="0" y="0" width="190" height="290" fill="url(#curtainL)"/>
-  <rect x="710" y="0" width="190" height="290" fill="url(#curtainR)"/>
-  <g stroke="#090405" stroke-width="2" opacity="0.55">
-    <path d="M 28 0 Q 34 140 24 285"/>
-    <path d="M 62 0 Q 70 140 58 285"/>
-    <path d="M 98 0 Q 104 140 94 285"/>
-    <path d="M 872 0 Q 866 140 876 285"/>
-    <path d="M 838 0 Q 830 140 842 285"/>
-    <path d="M 802 0 Q 796 140 806 285"/>
+  <!-- === CENÁRIO DO PALCO DENTRO DA MOLDURA === -->
+  <g clip-path="url(#stageClip)">
+    <!-- Fundo azul-índigo -->
+    <rect x="24" y="18" width="852" height="260" fill="url(#indigoStage)"/>
+
+    <!-- Cortinas drapeadas translúcidas (Foto 3) -->
+    <path d="M 24 20 Q 95 135 60 225 L 185 225 Q 155 120 210 20 Z" fill="url(#drapeBlue)"/>
+    <path d="M 190 20 Q 250 130 225 215 L 360 215 Q 320 110 385 20 Z" fill="url(#drapeMagenta)"/>
+    <path d="M 520 20 Q 580 120 555 215 L 700 215 Q 665 115 720 20 Z" fill="url(#drapeBlue)"/>
+    <path d="M 700 20 Q 755 125 735 220 L 875 220 Q 845 120 875 20 Z" fill="url(#drapeMagenta)"/>
+
+    <!-- 4 feixes diagonais rosa-carmim subindo (Fotos 1 e 2) -->
+    <g class="beam">
+      <!-- Feixe esquerda -->
+      <polygon points="185,18 255,18 335,198 295,204" fill="url(#pinkBeamUp)" opacity="0.72"/>
+      <!-- Feixe centro-topo -->
+      <polygon points="390,18 448,18 482,168 450,174" fill="url(#pinkBeamUp)" opacity="0.65"/>
+      <!-- Feixe principal direita (o mais marcante das fotos 1 e 2) -->
+      <polygon points="602,18 672,18 724,194 676,202" fill="url(#pinkBeamUp)" opacity="0.92"/>
+      <!-- Feixe canto direito -->
+      <polygon points="768,18 828,18 854,205 812,212" fill="url(#pinkBeamUp)" opacity="0.78"/>
+    </g>
+
+    <!-- Brilho dos refletores de chão (pontos rosa-branco da direita) -->
+    <circle cx="700" cy="196" r="22" fill="url(#floorBulb)"/>
+    <circle cx="832" cy="206" r="18" fill="url(#floorBulb)"/>
+    <circle cx="466" cy="170" r="14" fill="url(#floorBulb)" opacity="0.7"/>
+
+    <!-- Iluminação azul + rosada do tapete persa no chão -->
+    <ellipse cx="380" cy="252" rx="340" ry="62" fill="url(#rugBlue)"/>
+    <ellipse cx="560" cy="248" rx="240" ry="52" fill="url(#rugRose)"/>
+
+    <!-- Lírios brancos + folhagem escura na sombra (Esquerda) -->
+    <g id="lilies-l">
+      <g stroke="#293836" stroke-width="2" fill="none" opacity="0.85">
+        <path d="M 95 270 Q 108 225 130 202"/>
+        <path d="M 135 270 Q 145 232 168 214"/>
+        <path d="M 188 272 Q 195 245 215 232"/>
+      </g>
+      <g fill="#22302e" opacity="0.9">
+        <ellipse cx="110" cy="242" rx="14" ry="5" transform="rotate(-35 110 242)"/>
+        <ellipse cx="152" cy="246" rx="15" ry="5" transform="rotate(28 152 246)"/>
+        <ellipse cx="204" cy="254" rx="12" ry="4" transform="rotate(-22 204 254)"/>
+      </g>
+      <!-- Lírio 1 -->
+      <g transform="translate(130, 198)">
+        <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(-12)"/>
+        <ellipse cx="8" cy="-3" rx="3.2" ry="8.5" fill="#eae8e4" transform="rotate(48)"/>
+        <ellipse cx="-8" cy="-3" rx="3.2" ry="8.5" fill="#eae8e4" transform="rotate(-55)"/>
+        <ellipse cx="5" cy="6" rx="3" ry="7.5" fill="#d9dce6" transform="rotate(120)"/>
+        <ellipse cx="-5" cy="6" rx="3" ry="7.5" fill="#d9dce6" transform="rotate(-120)"/>
+        <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
+      </g>
+      <!-- Lírio 2 -->
+      <g transform="translate(168, 214) scale(0.82)">
+        <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(10)"/>
+        <ellipse cx="8" cy="-3" rx="3.2" ry="8.5" fill="#e6e4e0" transform="rotate(55)"/>
+        <ellipse cx="-8" cy="-3" rx="3.2" ry="8.5" fill="#e6e4e0" transform="rotate(-48)"/>
+        <ellipse cx="5" cy="6" rx="3" ry="7.5" fill="#cfd5e6" transform="rotate(125)"/>
+        <ellipse cx="-5" cy="6" rx="3" ry="7.5" fill="#cfd5e6" transform="rotate(-118)"/>
+        <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
+      </g>
+      <!-- Lírio 3 -->
+      <g transform="translate(215, 232) scale(0.68)">
+        <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f5f3ee"/>
+        <ellipse cx="7" cy="-2" rx="3" ry="8" fill="#dfe2ec" transform="rotate(52)"/>
+        <ellipse cx="-7" cy="-2" rx="3" ry="8" fill="#dfe2ec" transform="rotate(-52)"/>
+        <circle cx="0" cy="0" r="2" fill="#9c2944"/>
+      </g>
+    </g>
+
+    <!-- Lírios brancos + folhagem escura na sombra (Direita) -->
+    <g id="lilies-r">
+      <g stroke="#293836" stroke-width="2" fill="none" opacity="0.85">
+        <path d="M 805 270 Q 792 225 770 202"/>
+        <path d="M 760 270 Q 748 232 728 216"/>
+        <path d="M 702 272 Q 695 245 678 235"/>
+      </g>
+      <g fill="#22302e" opacity="0.9">
+        <ellipse cx="788" cy="242" rx="14" ry="5" transform="rotate(35 788 242)"/>
+        <ellipse cx="744" cy="246" rx="15" ry="5" transform="rotate(-28 744 246)"/>
+        <ellipse cx="692" cy="255" rx="12" ry="4" transform="rotate(22 692 255)"/>
+      </g>
+      <!-- Lírio 1 -->
+      <g transform="translate(770, 200)">
+        <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(14)"/>
+        <ellipse cx="-8" cy="-3" rx="3.2" ry="8.5" fill="#eae8e4" transform="rotate(-48)"/>
+        <ellipse cx="8" cy="-3" rx="3.2" ry="8.5" fill="#eae8e4" transform="rotate(55)"/>
+        <ellipse cx="-5" cy="6" rx="3" ry="7.5" fill="#d9dce6" transform="rotate(-120)"/>
+        <ellipse cx="5" cy="6" rx="3" ry="7.5" fill="#d9dce6" transform="rotate(120)"/>
+        <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
+      </g>
+      <!-- Lírio 2 -->
+      <g transform="translate(728, 216) scale(0.8)">
+        <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(-10)"/>
+        <ellipse cx="-8" cy="-3" rx="3.2" ry="8.5" fill="#e6e4e0" transform="rotate(-55)"/>
+        <ellipse cx="8" cy="-3" rx="3.2" ry="8.5" fill="#e6e4e0" transform="rotate(48)"/>
+        <ellipse cx="-5" cy="6" rx="3" ry="7.5" fill="#cfd5e6" transform="rotate(-125)"/>
+        <ellipse cx="5" cy="6" rx="3" ry="7.5" fill="#cfd5e6" transform="rotate(118)"/>
+        <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
+      </g>
+      <!-- Lírio 3 -->
+      <g transform="translate(678, 235) scale(0.65)">
+        <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f5f3ee"/>
+        <ellipse cx="-7" cy="-2" rx="3" ry="8" fill="#dfe2ec" transform="rotate(-52)"/>
+        <ellipse cx="7" cy="-2" rx="3" ry="8" fill="#dfe2ec" transform="rotate(52)"/>
+        <circle cx="0" cy="0" r="2" fill="#9c2944"/>
+      </g>
+    </g>
+
+    <!-- Conjuntos de velas pretas finas no chão (Foto 1) -->
+    <g id="stage-candles">
+      <!-- Grupo esquerda -->
+      <rect x="148" y="238" width="5" height="36" fill="#080810"/>
+      <rect x="160" y="246" width="5" height="28" fill="#080810"/>
+      <rect x="174" y="232" width="5" height="42" fill="#080810"/>
+      <circle cx="150.5" cy="234" r="10" fill="url(#candleGlow)" class="f1"/>
+      <circle cx="162.5" cy="242" r="9" fill="url(#candleGlow)" class="f2"/>
+      <circle cx="176.5" cy="228" r="11" fill="url(#candleGlow)" class="f3"/>
+      <circle cx="150.5" cy="234" r="2" fill="#fffbe0"/>
+      <circle cx="162.5" cy="242" r="1.8" fill="#fffbe0"/>
+      <circle cx="176.5" cy="228" r="2.1" fill="#fffbe0"/>
+
+      <!-- Grupo direita -->
+      <rect x="706" y="226" width="5" height="48" fill="#080810"/>
+      <rect x="720" y="240" width="5" height="34" fill="#080810"/>
+      <rect x="734" y="234" width="5" height="40" fill="#080810"/>
+      <rect x="748" y="248" width="5" height="26" fill="#080810"/>
+      <circle cx="708.5" cy="222" r="11" fill="url(#candleGlow)" class="f2"/>
+      <circle cx="722.5" cy="236" r="10" fill="url(#candleGlow)" class="f3"/>
+      <circle cx="736.5" cy="230" r="10" fill="url(#candleGlow)" class="f1"/>
+      <circle cx="750.5" cy="244" r="9" fill="url(#candleGlow)" class="f2"/>
+      <circle cx="708.5" cy="222" r="2.1" fill="#fffbe0"/>
+      <circle cx="722.5" cy="236" r="1.9" fill="#fffbe0"/>
+      <circle cx="736.5" cy="230" r="2" fill="#fffbe0"/>
+      <circle cx="750.5" cy="244" r="1.8" fill="#fffbe0"/>
+    </g>
+
+    <!-- Vinheta central para leitura perfeita do texto -->
+    <rect x="24" y="18" width="852" height="260" fill="url(#textScrim)"/>
+
+    <!-- Título estilo logo NIRVANA (Serifado alto + degradê fogo/ouro) -->
+    <g transform="translate(450, 146) scale(0.84, 1.18)">
+      <text x="2" y="3" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="52" font-weight="700" letter-spacing="3.5" fill="#07050c" opacity="0.85">
+        JOÃO PEDRO
+      </text>
+      <text x="0" y="0" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="52" font-weight="700" letter-spacing="3.5" fill="url(#nirvanaTitle)">
+        JOÃO PEDRO
+      </text>
+    </g>
+
+    <text x="450" y="184" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="11.5" font-weight="700" letter-spacing="4" fill="#f2efe9">
+      DO CARMO  •  FULL-STACK &amp; DATA
+    </text>
+
+    <text x="450" y="212" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="14.5" letter-spacing="0.8" fill="#c7cde8">
+      Come as you are — clean code, structured data, zero noise.
+    </text>
   </g>
 
-  <!-- Feixe de luz do lustre -->
-  <polygon points="365,55 535,55 680,285 220,285" fill="url(#chandelierBeam)"/>
-
-  <!-- 6 cordas sutis de violão acústico atravessando o fundo -->
-  <g stroke="#d49a55" opacity="0.13">
-    <line x1="150" y1="146" x2="750" y2="146" stroke-width="0.6"/>
-    <line x1="150" y1="152" x2="750" y2="152" stroke-width="0.7"/>
-    <line x1="150" y1="158" x2="750" y2="158" stroke-width="0.8"/>
-    <line x1="150" y1="164" x2="750" y2="164" stroke-width="0.9"/>
-    <line x1="150" y1="170" x2="750" y2="170" stroke-width="1.0"/>
-    <line x1="150" y1="176" x2="750" y2="176" stroke-width="1.15"/>
+  <!-- === MOLDURA RABISCADA À MÃO (Referência direta à Foto 2) === -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Traço grosso de pincel preto -->
+    <path d="M 32 28 Q 448 14 868 26 Q 877 148 864 269 Q 452 282 32 268 Q 22 148 32 28 Z" stroke="#040509" stroke-width="7"/>
+    <!-- Traços sobrepostos irregulares (branco giz / carmim sutil para aparecer no Dark Mode) -->
+    <path d="M 24 34 Q 445 14 876 28" stroke="#ece8e1" stroke-width="1.3" opacity="0.55"/>
+    <path d="M 30 22 Q 460 19 866 33" stroke="#e33d68" stroke-width="1.1" opacity="0.55"/>
+    <path d="M 862 19 Q 876 146 866 276" stroke="#ece8e1" stroke-width="1.2" opacity="0.5"/>
+    <path d="M 871 27 Q 868 152 859 271" stroke="#e33d68" stroke-width="1.1" opacity="0.45"/>
+    <path d="M 874 264 Q 452 281 24 266" stroke="#ece8e1" stroke-width="1.3" opacity="0.55"/>
+    <path d="M 862 272 Q 440 276 34 262" stroke="#e33d68" stroke-width="1.1" opacity="0.5"/>
+    <path d="M 35 275 Q 21 150 32 20" stroke="#ece8e1" stroke-width="1.2" opacity="0.5"/>
+    <path d="M 27 264 Q 30 145 38 26" stroke="#e33d68" stroke-width="1.1" opacity="0.45"/>
   </g>
 
-  <!-- Lustre de cristal no topo -->
-  <g id="chandelier">
-    <line x1="450" y1="0" x2="450" y2="68" stroke="#c89a5b" stroke-width="1.4" opacity="0.7"/>
-    <circle cx="450" cy="34" r="4" fill="#d9a864" opacity="0.85"/>
-    <!-- Braços do lustre -->
-    <g fill="none" stroke="#c89a5b" stroke-width="1.2" opacity="0.72">
-      <path d="M 450 42 C 430 62, 405 60, 392 44"/>
-      <path d="M 450 42 C 470 62, 495 60, 508 44"/>
-      <path d="M 450 48 C 435 66, 422 62, 418 50"/>
-      <path d="M 450 48 C 465 66, 478 62, 482 50"/>
-    </g>
-    <!-- Cristais pendentes -->
-    <g fill="#f3dfc1" opacity="0.45">
-      <polygon points="450,68 453,75 450,82 447,75"/>
-      <polygon points="418,62 420,67 418,72 416,67"/>
-      <polygon points="482,62 484,67 482,72 480,67"/>
-      <polygon points="392,58 394,63 392,68 390,63"/>
-      <polygon points="508,58 510,63 508,68 506,63"/>
-    </g>
-    <!-- Velinhas do lustre -->
-    <g class="halo-pulse">
-      <circle cx="392" cy="41" r="11" fill="url(#candleHalo)"/>
-      <circle cx="418" cy="47" r="10" fill="url(#candleHalo)"/>
-      <circle cx="482" cy="47" r="10" fill="url(#candleHalo)"/>
-      <circle cx="508" cy="41" r="11" fill="url(#candleHalo)"/>
-    </g>
-    <g fill="#fff0c2">
-      <circle cx="392" cy="41" r="2.1"/>
-      <circle cx="418" cy="47" r="1.9"/>
-      <circle cx="482" cy="47" r="1.9"/>
-      <circle cx="508" cy="41" r="2.1"/>
-    </g>
+  <!-- === RODAPÉ ESTILO CAPA "UNPLUGGED IN NEW YORK" (Foto 2) === -->
+  <g transform="translate(450, 314)">
+    <text x="0" y="0" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="22" font-weight="700" letter-spacing="4.5">
+      <tspan fill="#dc2f46">UNPLUGGED</tspan>
+      <tspan fill="#f2efe9"> IN CODE</tspan>
+    </text>
   </g>
 
-  <!-- Tipografia estilo transmissão MTV Unplugged / encarte 1993 -->
-  <text x="450" y="114" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="10.5" letter-spacing="3" fill="#c99555" opacity="0.9">
-    LIVE SESSION  •  UNPLUGGED IN CODE  •  MOGI DAS CRUZES
+  <text x="450" y="337" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="9.5" letter-spacing="2.6" fill="#8f9bd1">
+    FATEC MOGI DAS CRUZES   ·   ENGLISH B2   ·   OPEN TO FIRST IT OPPORTUNITY
   </text>
-
-  <text x="450" y="164" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="36" letter-spacing="4.5" fill="#f5ebdc">
-    JOÃO PEDRO DO CARMO
-  </text>
-
-  <!-- Linha divisória com detalhe central -->
-  <line x1="280" y1="184" x2="435" y2="184" stroke="#c99555" stroke-width="0.8" opacity="0.5"/>
-  <polygon points="450,180 454,184 450,188 446,184" fill="#d9a45b" opacity="0.85"/>
-  <line x1="465" y1="184" x2="620" y2="184" stroke="#c99555" stroke-width="0.8" opacity="0.5"/>
-
-  <text x="450" y="211" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="15.5" letter-spacing="0.6" fill="#dfb06a">
-    Full-Stack Development &amp; Data Analysis — Come As You Are
-  </text>
-
-  <text x="450" y="242" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="10" letter-spacing="2.2" fill="#a89886">
-    SYSTEMS ANALYSIS @ FATEC   |   ENGLISH B2   |   STEREO SESSION
-  </text>
-
-  <!-- Chão do palco -->
-  <rect x="0" y="282" width="900" height="38" fill="url(#stageFloor)"/>
-  <line x1="0" y1="282" x2="900" y2="282" stroke="#523622" stroke-width="1" opacity="0.6"/>
-
-  <!-- Arranjo de Lírios Brancos + Folhagem Verde-Oliva (Esquerda) -->
-  <g id="lilies-left" opacity="0.82">
-    <path d="M 188 286 Q 198 262 212 252" fill="none" stroke="#5c6648" stroke-width="1.8"/>
-    <path d="M 192 286 Q 178 268 172 258" fill="none" stroke="#5c6648" stroke-width="1.5"/>
-    <path d="M 195 275 Q 208 272 215 278 Q 205 282 195 275 Z" fill="#4f593e"/>
-    <!-- Flor do lírio -->
-    <g transform="translate(212, 250)">
-      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#ede2d0" transform="rotate(-15)"/>
-      <ellipse cx="6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(42)"/>
-      <ellipse cx="-6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(-58)"/>
-      <ellipse cx="4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(115)"/>
-      <ellipse cx="-4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(-115)"/>
-      <circle cx="0" cy="0" r="2.2" fill="#7a2c24"/>
-    </g>
-    <!-- Segundo botão menor -->
-    <g transform="translate(172, 257) scale(0.72)">
-      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#e6d9c5" transform="rotate(-25)"/>
-      <ellipse cx="6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(35)"/>
-      <ellipse cx="-6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(-65)"/>
-      <circle cx="0" cy="0" r="2" fill="#7a2c24"/>
-    </g>
-  </g>
-
-  <!-- Arranjo de Lírios Brancos + Folhagem Verde-Oliva (Direita) -->
-  <g id="lilies-right" opacity="0.82">
-    <path d="M 712 286 Q 702 262 688 252" fill="none" stroke="#5c6648" stroke-width="1.8"/>
-    <path d="M 708 286 Q 722 268 728 258" fill="none" stroke="#5c6648" stroke-width="1.5"/>
-    <path d="M 705 275 Q 692 272 685 278 Q 695 282 705 275 Z" fill="#4f593e"/>
-    <g transform="translate(688, 250)">
-      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#ede2d0" transform="rotate(15)"/>
-      <ellipse cx="-6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(-42)"/>
-      <ellipse cx="6" cy="-3" rx="3.2" ry="7.5" fill="#e4d6c0" transform="rotate(58)"/>
-      <ellipse cx="-4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(-115)"/>
-      <ellipse cx="4" cy="4" rx="2.8" ry="6.5" fill="#d9cab2" transform="rotate(115)"/>
-      <circle cx="0" cy="0" r="2.2" fill="#7a2c24"/>
-    </g>
-    <g transform="translate(728, 257) scale(0.72)">
-      <ellipse cx="0" cy="-7" rx="3.2" ry="7.5" fill="#e6d9c5" transform="rotate(25)"/>
-      <ellipse cx="-6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(-35)"/>
-      <ellipse cx="6" cy="-2" rx="3" ry="7" fill="#d9cab2" transform="rotate(65)"/>
-      <circle cx="0" cy="0" r="2" fill="#7a2c24"/>
-    </g>
-  </g>
-
-  <!-- Velas Pretas (Esquerda) -->
-  <g id="candles-left">
-    <!-- Halos -->
-    <circle cx="88" cy="216" r="26" fill="url(#candleHalo)" class="halo-pulse"/>
-    <circle cx="118" cy="238" r="22" fill="url(#candleHalo)" class="halo-pulse"/>
-    <circle cx="144" cy="252" r="20" fill="url(#candleHalo)" class="halo-pulse"/>
-    <!-- Corpos -->
-    <rect x="80" y="226" width="16" height="66" rx="2" fill="url(#blackWax)"/>
-    <rect x="111" y="248" width="14" height="46" rx="2" fill="url(#blackWax)"/>
-    <rect x="138" y="261" width="12" height="33" rx="2" fill="url(#blackWax)"/>
-    <!-- Chamas -->
-    <path d="M 88 206 C 92 213, 92 221, 88 224 C 84 221, 84 213, 88 206 Z" fill="#f09432" class="flicker-a"/>
-    <path d="M 88 213 C 90 217, 90 221, 88 223 C 86 221, 86 217, 88 213 Z" fill="#fff4cc" class="flicker-a"/>
-
-    <path d="M 118 230 C 121.5 236, 121.5 243, 118 246 C 114.5 243, 114.5 236, 118 230 Z" fill="#f09432" class="flicker-b"/>
-    <path d="M 118 236 C 119.8 239.5, 119.8 243, 118 245 C 116.2 243, 116.2 239.5, 118 236 Z" fill="#fff4cc" class="flicker-b"/>
-
-    <path d="M 144 245 C 147 250, 147 256, 144 259 C 141 256, 141 250, 144 245 Z" fill="#f09432" class="flicker-c"/>
-    <path d="M 144 250 C 145.5 253, 145.5 256, 144 258 C 142.5 256, 142.5 253, 144 250 Z" fill="#fff4cc" class="flicker-c"/>
-  </g>
-
-  <!-- Velas Pretas (Direita) -->
-  <g id="candles-right">
-    <circle cx="812" cy="216" r="26" fill="url(#candleHalo)" class="halo-pulse"/>
-    <circle cx="782" cy="238" r="22" fill="url(#candleHalo)" class="halo-pulse"/>
-    <circle cx="756" cy="252" r="20" fill="url(#candleHalo)" class="halo-pulse"/>
-    <!-- Corpos -->
-    <rect x="804" y="226" width="16" height="66" rx="2" fill="url(#blackWaxR)"/>
-    <rect x="775" y="248" width="14" height="46" rx="2" fill="url(#blackWaxR)"/>
-    <rect x="750" y="261" width="12" height="33" rx="2" fill="url(#blackWaxR)"/>
-    <!-- Chamas -->
-    <path d="M 812 206 C 816 213, 816 221, 812 224 C 808 221, 808 213, 812 206 Z" fill="#f09432" class="flicker-b"/>
-    <path d="M 812 213 C 814 217, 814 221, 812 223 C 810 221, 810 217, 812 213 Z" fill="#fff4cc" class="flicker-b"/>
-
-    <path d="M 782 230 C 785.5 236, 785.5 243, 782 246 C 778.5 243, 778.5 236, 782 230 Z" fill="#f09432" class="flicker-c"/>
-    <path d="M 782 236 C 783.8 239.5, 783.8 243, 782 245 C 780.2 243, 780.2 239.5, 782 236 Z" fill="#fff4cc" class="flicker-c"/>
-
-    <path d="M 756 245 C 759 250, 759 256, 756 259 C 753 256, 753 250, 756 245 Z" fill="#f09432" class="flicker-a"/>
-    <path d="M 756 250 C 757.5 253, 757.5 256, 756 258 C 754.5 256, 754.5 253, 756 250 Z" fill="#fff4cc" class="flicker-a"/>
-  </g>
-
-  <!-- Moldura fina vintage -->
-  <rect x="14" y="14" width="872" height="292" rx="4" fill="none" stroke="#d49a55" stroke-width="0.9" opacity="0.22"/>
 </svg>
