@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 56" width="292" height="56" role="img" aria-label="LinkedIn — /in/docarmojoao">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141936"/>
+      <stop offset="65%" stop-color="#0d1022"/>
+      <stop offset="100%" stop-color="#2c132a"/>
+    </linearGradient>
+    <linearGradient id="bm" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e33d68" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ff7c9d" stop-opacity="0.42"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="286" height="50" rx="5" fill="url(#bg)"/>
+  <polygon points="215,3 289,3 255,53 185,53" fill="url(#bm)"/>
+  <rect x="3" y="3" width="286" height="50" rx="5" fill="none" stroke="#040509" stroke-width="2"/>
+  <path d="M 6 5 Q 146 2 286 6" fill="none" stroke="#ece8e1" stroke-width="0.9" opacity="0.45"/>
+  <path d="M 6 51 Q 146 54 286 50" fill="none" stroke="#e33d68" stroke-width="1.2" opacity="0.65"/>
+  <rect x="14" y="13" width="30" height="30" rx="4" fill="#1e1024" stroke="#e33d68" stroke-width="1.1"/>
+  <g transform="translate(21, 20) scale(0.68)" fill="#ff6685">
+    <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.83-2.2 3.77-2.2 4.03 0 4.78 2.65 4.78 6.1V24h-4v-8.1c0-1.93-.04-4.42-2.7-4.42-2.7 0-3.11 2.1-3.11 4.28V24h-4V8z"/>
+  </g>
+  <text x="56" y="25" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#f5ce3e">LINKEDIN</text>
+  <text x="56" y="42" font-family="Courier New, Courier, monospace" font-size="10.5" fill="#c7cde8">/in/docarmojoao</text>
+  <text x="272" y="34" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#ff7c9d">↗</text>
+</svg>
