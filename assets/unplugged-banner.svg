@@ -5,7 +5,7 @@
       <path d="M 36 28 Q 450 18 864 27 Q 872 148 863 268 Q 450 278 35 267 Q 26 148 36 28 Z"/>
     </clipPath>
 
-    <!-- Fundo índigo noturno do palco (Fotos 1 e 3) -->
+    <!-- Fundo índigo noturno do palco -->
     <radialGradient id="indigoStage" cx="50%" cy="55%" r="65%">
       <stop offset="0%" stop-color="#28234a"/>
       <stop offset="48%" stop-color="#171b38"/>
@@ -26,7 +26,7 @@
       <stop offset="100%" stop-color="#0b0d1c" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Cortinas translúcidas azul-violeta / púrpura (Foto 3) -->
+    <!-- Cortinas translúcidas azul-violeta / púrpura -->
     <linearGradient id="drapeBlue" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#5d6cb8" stop-opacity="0.42"/>
       <stop offset="55%" stop-color="#4a3c78" stop-opacity="0.24"/>
@@ -38,7 +38,7 @@
       <stop offset="100%" stop-color="#12142b" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Feixes diagonais rosa-carmim subindo do chão (Fotos 1 e 2) -->
+    <!-- Feixes diagonais rosa-carmim subindo do chão -->
     <linearGradient id="pinkBeamUp" x1="50%" y1="100%" x2="35%" y2="0%">
       <stop offset="0%" stop-color="#ff8aa6" stop-opacity="0.88"/>
       <stop offset="28%" stop-color="#e33d68" stop-opacity="0.62"/>
@@ -60,14 +60,14 @@
       <stop offset="100%" stop-color="#e06b38" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Degradê clássico do logo NIRVANA na capa (Vermelho -> Laranja -> Amarelo) -->
+    <!-- Degradê clássico do logo NIRVANA (Vermelho -> Laranja -> Amarelo) -->
     <linearGradient id="nirvanaTitle" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#df2027"/>
       <stop offset="48%" stop-color="#f07219"/>
       <stop offset="100%" stop-color="#fae243"/>
     </linearGradient>
 
-    <!-- Vinheta suave no centro para nitidez máxima do texto -->
+    <!-- Vinheta suave no centro para nitidez do texto -->
     <radialGradient id="textScrim" cx="50%" cy="46%" r="36%">
       <stop offset="0%" stop-color="#080a16" stop-opacity="0.62"/>
       <stop offset="70%" stop-color="#080a16" stop-opacity="0.28"/>
@@ -95,28 +95,23 @@
 
   <!-- === CENÁRIO DO PALCO DENTRO DA MOLDURA === -->
   <g clip-path="url(#stageClip)">
-    <!-- Fundo azul-índigo -->
     <rect x="24" y="18" width="852" height="260" fill="url(#indigoStage)"/>
 
-    <!-- Cortinas drapeadas translúcidas (Foto 3) -->
+    <!-- Cortinas drapeadas translúcidas -->
     <path d="M 24 20 Q 95 135 60 225 L 185 225 Q 155 120 210 20 Z" fill="url(#drapeBlue)"/>
     <path d="M 190 20 Q 250 130 225 215 L 360 215 Q 320 110 385 20 Z" fill="url(#drapeMagenta)"/>
     <path d="M 520 20 Q 580 120 555 215 L 700 215 Q 665 115 720 20 Z" fill="url(#drapeBlue)"/>
     <path d="M 700 20 Q 755 125 735 220 L 875 220 Q 845 120 875 20 Z" fill="url(#drapeMagenta)"/>
 
-    <!-- 4 feixes diagonais rosa-carmim subindo (Fotos 1 e 2) -->
+    <!-- 4 feixes diagonais rosa-carmim subindo -->
     <g class="beam">
-      <!-- Feixe esquerda -->
       <polygon points="185,18 255,18 335,198 295,204" fill="url(#pinkBeamUp)" opacity="0.72"/>
-      <!-- Feixe centro-topo -->
       <polygon points="390,18 448,18 482,168 450,174" fill="url(#pinkBeamUp)" opacity="0.65"/>
-      <!-- Feixe principal direita (o mais marcante das fotos 1 e 2) -->
       <polygon points="602,18 672,18 724,194 676,202" fill="url(#pinkBeamUp)" opacity="0.92"/>
-      <!-- Feixe canto direito -->
       <polygon points="768,18 828,18 854,205 812,212" fill="url(#pinkBeamUp)" opacity="0.78"/>
     </g>
 
-    <!-- Brilho dos refletores de chão (pontos rosa-branco da direita) -->
+    <!-- Brilho dos refletores de chão -->
     <circle cx="700" cy="196" r="22" fill="url(#floorBulb)"/>
     <circle cx="832" cy="206" r="18" fill="url(#floorBulb)"/>
     <circle cx="466" cy="170" r="14" fill="url(#floorBulb)" opacity="0.7"/>
@@ -125,7 +120,7 @@
     <ellipse cx="380" cy="252" rx="340" ry="62" fill="url(#rugBlue)"/>
     <ellipse cx="560" cy="248" rx="240" ry="52" fill="url(#rugRose)"/>
 
-    <!-- Lírios brancos + folhagem escura na sombra (Esquerda) -->
+    <!-- Lírios brancos + folhagem escura (Esquerda) -->
     <g id="lilies-l">
       <g stroke="#293836" stroke-width="2" fill="none" opacity="0.85">
         <path d="M 95 270 Q 108 225 130 202"/>
@@ -137,7 +132,6 @@
         <ellipse cx="152" cy="246" rx="15" ry="5" transform="rotate(28 152 246)"/>
         <ellipse cx="204" cy="254" rx="12" ry="4" transform="rotate(-22 204 254)"/>
       </g>
-      <!-- Lírio 1 -->
       <g transform="translate(130, 198)">
         <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(-12)"/>
         <ellipse cx="8" cy="-3" rx="3.2" ry="8.5" fill="#eae8e4" transform="rotate(48)"/>
@@ -146,7 +140,6 @@
         <ellipse cx="-5" cy="6" rx="3" ry="7.5" fill="#d9dce6" transform="rotate(-120)"/>
         <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
       </g>
-      <!-- Lírio 2 -->
       <g transform="translate(168, 214) scale(0.82)">
         <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(10)"/>
         <ellipse cx="8" cy="-3" rx="3.2" ry="8.5" fill="#e6e4e0" transform="rotate(55)"/>
@@ -155,7 +148,6 @@
         <ellipse cx="-5" cy="6" rx="3" ry="7.5" fill="#cfd5e6" transform="rotate(-118)"/>
         <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
       </g>
-      <!-- Lírio 3 -->
       <g transform="translate(215, 232) scale(0.68)">
         <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f5f3ee"/>
         <ellipse cx="7" cy="-2" rx="3" ry="8" fill="#dfe2ec" transform="rotate(52)"/>
@@ -164,7 +156,7 @@
       </g>
     </g>
 
-    <!-- Lírios brancos + folhagem escura na sombra (Direita) -->
+    <!-- Lírios brancos + folhagem escura (Direita) -->
     <g id="lilies-r">
       <g stroke="#293836" stroke-width="2" fill="none" opacity="0.85">
         <path d="M 805 270 Q 792 225 770 202"/>
@@ -176,7 +168,6 @@
         <ellipse cx="744" cy="246" rx="15" ry="5" transform="rotate(-28 744 246)"/>
         <ellipse cx="692" cy="255" rx="12" ry="4" transform="rotate(22 692 255)"/>
       </g>
-      <!-- Lírio 1 -->
       <g transform="translate(770, 200)">
         <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(14)"/>
         <ellipse cx="-8" cy="-3" rx="3.2" ry="8.5" fill="#eae8e4" transform="rotate(-48)"/>
@@ -185,7 +176,6 @@
         <ellipse cx="5" cy="6" rx="3" ry="7.5" fill="#d9dce6" transform="rotate(120)"/>
         <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
       </g>
-      <!-- Lírio 2 -->
       <g transform="translate(728, 216) scale(0.8)">
         <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f7f5f0" transform="rotate(-10)"/>
         <ellipse cx="-8" cy="-3" rx="3.2" ry="8.5" fill="#e6e4e0" transform="rotate(-55)"/>
@@ -194,7 +184,6 @@
         <ellipse cx="5" cy="6" rx="3" ry="7.5" fill="#cfd5e6" transform="rotate(118)"/>
         <circle cx="0" cy="0" r="2.2" fill="#9c2944"/>
       </g>
-      <!-- Lírio 3 -->
       <g transform="translate(678, 235) scale(0.65)">
         <ellipse cx="0" cy="-9" rx="3.4" ry="9" fill="#f5f3ee"/>
         <ellipse cx="-7" cy="-2" rx="3" ry="8" fill="#dfe2ec" transform="rotate(-52)"/>
@@ -203,9 +192,8 @@
       </g>
     </g>
 
-    <!-- Conjuntos de velas pretas finas no chão (Foto 1) -->
+    <!-- Conjuntos de velas pretas finas no chão -->
     <g id="stage-candles">
-      <!-- Grupo esquerda -->
       <rect x="148" y="238" width="5" height="36" fill="#080810"/>
       <rect x="160" y="246" width="5" height="28" fill="#080810"/>
       <rect x="174" y="232" width="5" height="42" fill="#080810"/>
@@ -216,7 +204,6 @@
       <circle cx="162.5" cy="242" r="1.8" fill="#fffbe0"/>
       <circle cx="176.5" cy="228" r="2.1" fill="#fffbe0"/>
 
-      <!-- Grupo direita -->
       <rect x="706" y="226" width="5" height="48" fill="#080810"/>
       <rect x="720" y="240" width="5" height="34" fill="#080810"/>
       <rect x="734" y="234" width="5" height="40" fill="#080810"/>
@@ -231,10 +218,10 @@
       <circle cx="750.5" cy="244" r="1.8" fill="#fffbe0"/>
     </g>
 
-    <!-- Vinheta central para leitura perfeita do texto -->
+    <!-- Vinheta central para leitura perfeita -->
     <rect x="24" y="18" width="852" height="260" fill="url(#textScrim)"/>
 
-    <!-- Título estilo logo NIRVANA (Serifado alto + degradê fogo/ouro) -->
+    <!-- Título estilo logo NIRVANA -->
     <g transform="translate(450, 146) scale(0.84, 1.18)">
       <text x="2" y="3" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="52" font-weight="700" letter-spacing="3.5" fill="#07050c" opacity="0.85">
         JOÃO PEDRO
@@ -253,11 +240,9 @@
     </text>
   </g>
 
-  <!-- === MOLDURA RABISCADA À MÃO (Referência direta à Foto 2) === -->
+  <!-- === MOLDURA RABISCADA À MÃO === -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Traço grosso de pincel preto -->
     <path d="M 32 28 Q 448 14 868 26 Q 877 148 864 269 Q 452 282 32 268 Q 22 148 32 28 Z" stroke="#040509" stroke-width="7"/>
-    <!-- Traços sobrepostos irregulares (branco giz / carmim sutil para aparecer no Dark Mode) -->
     <path d="M 24 34 Q 445 14 876 28" stroke="#ece8e1" stroke-width="1.3" opacity="0.55"/>
     <path d="M 30 22 Q 460 19 866 33" stroke="#e33d68" stroke-width="1.1" opacity="0.55"/>
     <path d="M 862 19 Q 876 146 866 276" stroke="#ece8e1" stroke-width="1.2" opacity="0.5"/>
@@ -268,7 +253,7 @@
     <path d="M 27 264 Q 30 145 38 26" stroke="#e33d68" stroke-width="1.1" opacity="0.45"/>
   </g>
 
-  <!-- === RODAPÉ ESTILO CAPA "UNPLUGGED IN NEW YORK" (Foto 2) === -->
+  <!-- === RODAPÉ ESTILO CAPA "UNPLUGGED IN NEW YORK" === -->
   <g transform="translate(450, 314)">
     <text x="0" y="0" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="22" font-weight="700" letter-spacing="4.5">
       <tspan fill="#dc2f46">UNPLUGGED</tspan>
