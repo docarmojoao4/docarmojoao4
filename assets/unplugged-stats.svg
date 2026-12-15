@@ -15,6 +15,7 @@
   <rect x="4" y="4" width="892" height="248" rx="7" fill="url(#sbg)"/>
   <polygon points="725,4 855,4 765,252 635,252" fill="url(#sbeam)"/>
 
+  <!-- Moldura dupla + rabisco estilo capa do álbum -->
   <rect x="4" y="4" width="892" height="248" rx="7" fill="none" stroke="#040509" stroke-width="2.5"/>
   <rect x="11" y="11" width="878" height="234" rx="5" fill="none" stroke="#3c2647" stroke-width="0.9"/>
   <path d="M 8 6 Q 450 2 892 7" fill="none" stroke="#ece8e1" stroke-width="1" opacity="0.42"/>
@@ -22,11 +23,14 @@
   <path d="M 6 10 Q 3 128 7 246" fill="none" stroke="#ece8e1" stroke-width="0.9" opacity="0.3"/>
   <path d="M 894 10 Q 897 128 893 246" fill="none" stroke="#e33d68" stroke-width="0.9" opacity="0.4"/>
 
+  <!-- Cabeçalhos das colunas -->
   <text x="36" y="38" font-family="Courier New, Courier, monospace" font-size="11" font-weight="700" letter-spacing="2.8" fill="#9ba6d6">SESSION ARCHIVE</text>
   <text x="454" y="38" font-family="Courier New, Courier, monospace" font-size="11" font-weight="700" letter-spacing="2.6" fill="#9ba6d6">LANGUAGES PLAYED · BY CODE VOLUME</text>
 
+  <!-- Divisória central -->
   <line x1="426" y1="26" x2="426" y2="230" stroke="#452847" stroke-width="1.1"/>
 
+  <!-- Coluna esquerda: métricas -->
   <g>
     <text x="38" y="84" font-family="Georgia, serif" font-size="12" fill="#f5ce3e">✦</text>
     <text x="58" y="88" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#f5ce3e">12</text>
@@ -41,10 +45,11 @@
     <text x="138" y="173" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="14" fill="#dcd8cf">on stage since</text>
 
     <text x="38" y="216" font-family="Georgia, serif" font-size="12" fill="#f5ce3e">✦</text>
-    <text x="58" y="220" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#f5ce3e">65</text>
+    <text x="58" y="220" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#f5ce3e">69</text>
     <text x="138" y="217" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="14" fill="#dcd8cf">contributions in the last year</text>
   </g>
 
+  <!-- Coluna direita: barras de linguagens -->
   <text x="454" y="79" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">JAVA</text>
   <rect x="562" y="69" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
   <rect x="562" y="69" width="77.5" height="12" rx="6" fill="#f5ce3e"/>
@@ -70,5 +75,5 @@
   <rect x="562" y="209" width="16.3" height="12" rx="6" fill="#7a8c62"/>
   <text x="862" y="219" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">6.9%</text>
 
-  <text x="862" y="238" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="10.5" fill="#7d86b0">public repositories · updated 2026-12-14</text>
+  <text x="862" y="238" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="10.5" fill="#7d86b0">public repositories · updated 2026-12-15</text>
 </svg>
