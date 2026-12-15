@@ -14,9 +14,9 @@
 <p align="center">
   <img src="./assets/sec-setlist.svg" alt="Setlist — Featured Projects" width="100%" />
   <a href="https://github.com/docarmojoao4/cadastro-fornecedores"><img src="./assets/track-01-fornecedores.svg" alt="Track 01 — Cadastro de Fornecedores" width="100%" /></a>
-  <a href="https://github.com/docarmojoao4/crud-estudantes-login"><img src="./assets/track-02-estudantes.svg" alt="Track 02 — CRUD de Estudantes e Login" width="100%" /></a>
+  <a href="https://crud-estudantes-login.vercel.app"><img src="./assets/track-02-estudantes-live.svg" alt="Track 02 — CRUD de Estudantes e Login (Live App)" width="100%" /></a>
   <a href="https://registro-de-ocorrencias.vercel.app"><img src="./assets/track-03-ocorrencias.svg" alt="Track 03 — Registro de Ocorrências (Live App)" width="100%" /></a>
-  <sub><a href="https://github.com/docarmojoao4/registro-ocorrencias">Source code — registro-ocorrencias ↗</a></sub>
+  <sub>Source code: <a href="https://github.com/docarmojoao4/crud-estudantes-login">crud-estudantes-login ↗</a> &nbsp;·&nbsp; <a href="https://github.com/docarmojoao4/registro-ocorrencias">registro-ocorrencias ↗</a></sub>
 </p>
 
 <p align="center">
