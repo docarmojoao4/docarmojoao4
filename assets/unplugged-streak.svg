@@ -70,9 +70,9 @@
     <path d="M 450 18 C 455 24, 455 32, 450 35 C 445 32, 445 24, 450 18 Z" fill="#f07219"/>
     <path d="M 450 23 C 452.5 27, 452.5 32, 450 34 C 447.5 32, 447.5 27, 450 23 Z" fill="#fff6cc"/>
   </g>
-  <text x="450" y="79" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="33" font-weight="700" fill="#f5ce3e">1</text>
+  <text x="450" y="79" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="33" font-weight="700" fill="#f5ce3e">0</text>
   <text x="450" y="125" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#f5ce3e">CURRENT STREAK</text>
-  <text x="450" y="145" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#9ba6d6">Dec 17, 2026</text>
+  <text x="450" y="145" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="12" fill="#9ba6d6">No active streak</text>
 
   <!-- Coluna 3: Longest Streak -->
   <text x="745" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#ff6b8b">✦</text>
