@@ -45,35 +45,35 @@
     <text x="138" y="173" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="14" fill="#dcd8cf">on stage since</text>
 
     <text x="38" y="216" font-family="Georgia, serif" font-size="12" fill="#f5ce3e">✦</text>
-    <text x="58" y="220" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#f5ce3e">72</text>
+    <text x="58" y="220" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#f5ce3e">75</text>
     <text x="138" y="217" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="14" fill="#dcd8cf">contributions in the last year</text>
   </g>
 
   <!-- Coluna direita: barras de linguagens -->
   <text x="454" y="79" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">JAVA</text>
   <rect x="562" y="69" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
-  <rect x="562" y="69" width="77.5" height="12" rx="6" fill="#f5ce3e"/>
-  <text x="862" y="79" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">32.8%</text>
+  <rect x="562" y="69" width="98.0" height="12" rx="6" fill="#f5ce3e"/>
+  <text x="862" y="79" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">41.5%</text>
   <text x="454" y="107" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">TYPESCRIPT</text>
   <rect x="562" y="97" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
-  <rect x="562" y="97" width="70.9" height="12" rx="6" fill="#e84c6f"/>
-  <text x="862" y="107" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">30.0%</text>
+  <rect x="562" y="97" width="49.5" height="12" rx="6" fill="#e84c6f"/>
+  <text x="862" y="107" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">21.0%</text>
   <text x="454" y="135" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">JAVASCRIPT</text>
   <rect x="562" y="125" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
-  <rect x="562" y="125" width="30.8" height="12" rx="6" fill="#8e9cd9"/>
-  <text x="862" y="135" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">13.1%</text>
+  <rect x="562" y="125" width="45.2" height="12" rx="6" fill="#8e9cd9"/>
+  <text x="862" y="135" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">19.2%</text>
   <text x="454" y="163" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">HTML</text>
   <rect x="562" y="153" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
-  <rect x="562" y="153" width="21.5" height="12" rx="6" fill="#f07c29"/>
-  <text x="862" y="163" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">9.1%</text>
-  <text x="454" y="191" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">PYTHON</text>
+  <rect x="562" y="153" width="15.3" height="12" rx="6" fill="#f07c29"/>
+  <text x="862" y="163" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">6.5%</text>
+  <text x="454" y="191" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">CSS</text>
   <rect x="562" y="181" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
-  <rect x="562" y="181" width="19.0" height="12" rx="6" fill="#ece8e1"/>
-  <text x="862" y="191" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">8.1%</text>
-  <text x="454" y="219" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">CSS</text>
+  <rect x="562" y="181" width="14.7" height="12" rx="6" fill="#ece8e1"/>
+  <text x="862" y="191" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">6.2%</text>
+  <text x="454" y="219" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#f2efe9">PYTHON</text>
   <rect x="562" y="209" width="236" height="12" rx="6" fill="#1a1f3d" stroke="#36284c" stroke-width="0.9"/>
-  <rect x="562" y="209" width="16.3" height="12" rx="6" fill="#7a8c62"/>
-  <text x="862" y="219" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">6.9%</text>
+  <rect x="562" y="209" width="13.3" height="12" rx="6" fill="#7a8c62"/>
+  <text x="862" y="219" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="11.5" fill="#b8c1e6">5.6%</text>
 
-  <text x="862" y="238" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="10.5" fill="#7d86b0">public repositories · updated 2026-12-21</text>
+  <text x="862" y="238" text-anchor="end" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="10.5" fill="#7d86b0">public repositories · updated 2026-12-22</text>
 </svg>
